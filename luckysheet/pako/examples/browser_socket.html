@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<!-- <script src="https://cdn.jsdelivr.net/pako/1.0.3/pako.min.js"></script> -->
+
+<script src="./../dist/pako.js"></script>
+<script>
+  //'use strict';
+
+  // Initial object //////////////////////////////////////////////////////////////
+
+  const obj = [
+    { foo: 'bar', baz: 'baz' },
+    { abra: 1, cadabra: null }
+  ]
+
+  let result = pako.gzip(encodeURIComponent(JSON.stringify(obj)), { to: "string" });
+  ws = new WebSocket('ws://192.168.154.140:8888');
+  ws.onopen = function () {
+    ws.send(result);
+  }
+
+</script>
+
+</html>
+
+<body>
+  Sending objects to server, run server code to see result.
+</body>
