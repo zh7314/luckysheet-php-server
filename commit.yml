@@ -2,13 +2,1180 @@
 branches: {
   }
 fileChange:
+  /.gitignore:
+    newFile: !uuid 'fa7fd848679892b0306be5cdc07f4cf42ddd7056'
+    oldFile: null
+  /LICENSE:
+    newFile: !uuid '2e2e054cf7a4a97491a7a2407acc2842440cd051'
+    oldFile: null
   /README.en.md:
-    newFile: !uuid '79ea697044a3ec365a27296cf22ec2459caed2d4'
-    oldFile: null
+    newFile: null
+    oldFile: !uuid '79ea697044a3ec365a27296cf22ec2459caed2d4'
   /README.md:
-    newFile: !uuid '49b7e3e997e73147d73b8bc36d2a42989e3ef547'
+    newFile: !uuid 'd885c916dc5fed0428704786173405bdf1f7ba76'
+    oldFile: !uuid '49b7e3e997e73147d73b8bc36d2a42989e3ef547'
+  /app:
+    newFile: !uuid '91b96282ff75f572b7d889f1945f7fd6fd5b591f'
     oldFile: null
-gitCommitId: !uuid 'efab69d548865310295e7521dddd6edf0f3f0e0e'
+  /app/bootstrap:
+    newFile: !uuid '0634f3217be45f91c3ee65abe4d59bb97acf4bcb'
+    oldFile: null
+  /app/bootstrap/Channel.php:
+    newFile: !uuid 'bfc6e463a1428e51bed55f9ef64fed9d0d49f1a5'
+    oldFile: null
+  /app/controller:
+    newFile: !uuid 'cba926d71cfe1f10c46be73a45586b66d588d094'
+    oldFile: null
+  /app/controller/Admin:
+    newFile: !uuid '9c4816d82e3b99176d74f0597ab1c8bf2c17ce14'
+    oldFile: null
+  /app/controller/Admin/BaseController.php:
+    newFile: !uuid '4cda7fcd3d3e9ca7724b0f61c27835b610debd8f'
+    oldFile: null
+  /app/controller/Admin/JumpLinkManageController.php:
+    newFile: !uuid '45a948c0c5366dba500ae04178713d21e91e0b1f'
+    oldFile: null
+  /app/controller/Api:
+    newFile: !uuid '0b4998ddaaf1955a6f79ef3c4fbb11b6084c1ac0'
+    oldFile: null
+  /app/controller/Api/BaseController.php:
+    newFile: !uuid 'a6980eb4b125c56012169f95250401fd1c9a4b7c'
+    oldFile: null
+  /app/controller/Api/IndexController.php:
+    newFile: !uuid 'cbc05487e6f16013885ece59475d8beaa9dfdc73'
+    oldFile: null
+  /app/controller/Api/LuckysheetController.php:
+    newFile: !uuid 'fa40270f2173ed21b793d0cd37bd81b4efbfba0c'
+    oldFile: null
+  /app/functions.php:
+    newFile: !uuid '3d9df447e644b6c9d1e54de9b2accbd5cfbdd192'
+    oldFile: null
+  /app/middleware:
+    newFile: !uuid '00001a0678951727e8e6a9ff05b3c0ceef172098'
+    oldFile: null
+  /app/middleware/ApiCounter.php:
+    newFile: !uuid '88d5778d04227b4adccfc1a2c7d4286778b4c71d'
+    oldFile: null
+  /app/middleware/CrossDomain.php:
+    newFile: !uuid 'e5fe8dad15c4942679df3947c5a109aaf5b997ec'
+    oldFile: null
+  /app/middleware/StaticFile.php:
+    newFile: !uuid '682aa92295867f41aeba43114fec9592215e3455'
+    oldFile: null
+  /app/model:
+    newFile: !uuid '8194f060a9ed9db32065080b38358dbe38563516'
+    oldFile: null
+  /app/model/Admin.php:
+    newFile: !uuid 'db6a6a824a42e7d1219684b500684c22073b0077'
+    oldFile: null
+  /app/script:
+    newFile: !uuid 'af036ab4ef9cb057200e3afbea3e2a48dd9fbb83'
+    oldFile: null
+  /app/script/ImportExcelScript.php:
+    newFile: !uuid '7c65e2e51a6b1220e1640c2cb69492081bd58117'
+    oldFile: null
+  /app/service:
+    newFile: !uuid '4d6994f5079aac7940ebeb05866225da5613ca91'
+    oldFile: null
+  /app/service/JumpLinkService.php:
+    newFile: !uuid '4f9842f2eec585edc4f252e57eef15fd807d9c02'
+    oldFile: null
+  /app/service/JumpService.php:
+    newFile: !uuid 'd2c28e9ebeeb99d2cefdecbd80252975ce0c70df'
+    oldFile: null
+  /app/util:
+    newFile: !uuid '16e3a5bf7b222b4b4cb52d16ecd6a16cf84ae93b'
+    oldFile: null
+  /app/util/GlobalCode.php:
+    newFile: !uuid '3d4eef0b810bfe3ebdc64296d63ae7ce6e2c0f51'
+    oldFile: null
+  /app/util/Http.php:
+    newFile: !uuid 'c916f19b809c0e1e850b6913d3625ed4d2e0a164'
+    oldFile: null
+  /app/util/RedisCode.php:
+    newFile: !uuid 'beabb8b73acbcb158dedd926bb32acaddb7704f3'
+    oldFile: null
+  /app/util/ResponseTrait.php:
+    newFile: !uuid 'a2786de0bc4c0235e234bdbca5c318ad1d7e7671'
+    oldFile: null
+  /app/view:
+    newFile: !uuid '2ab43a258b3cc755db8a89c6ae1d8b265e8bf482'
+    oldFile: null
+  /app/view/index:
+    newFile: !uuid '1b8d75c078f5305e1d49365b7a0581267ea7697f'
+    oldFile: null
+  /app/view/index/view.html:
+    newFile: !uuid 'f45abbef4329ee25a93b0a65f8c471ef97f5bf2d'
+    oldFile: null
+  /composer.json:
+    newFile: !uuid '9be8692786dde26fc2027535b705626227eca752'
+    oldFile: null
+  /composer.lock:
+    newFile: !uuid '39855983c0bc6c9e720eb3736ecb2002ef27d2d7'
+    oldFile: null
+  /config:
+    newFile: !uuid '2c162c75e59f1e9dff8b3fdd70fd2c43153ac200'
+    oldFile: null
+  /config/app.php:
+    newFile: !uuid 'b4c54e8913d4e35643d2a2efde8e4a063fc198c5'
+    oldFile: null
+  /config/autoload.php:
+    newFile: !uuid 'a5aefff7883f37db8909572a25d66a6c3068f7b6'
+    oldFile: null
+  /config/bootstrap.php:
+    newFile: !uuid '22c40a83cb9176b3b2b85bb261e8151a8bf4879f'
+    oldFile: null
+  /config/container.php:
+    newFile: !uuid '663f6c303ea210a52ddcf726a58698198f699d2b'
+    oldFile: null
+  /config/database.php:
+    newFile: !uuid '1a2424662cba0817dda4fd05e32e7800960682e5'
+    oldFile: null
+  /config/dependence.php:
+    newFile: !uuid 'eec240f550c38baa4c8dfd1a204f500a9a6ce2bf'
+    oldFile: null
+  /config/exception.php:
+    newFile: !uuid '6fa18bac817d7dba42138e025cb6a5136dd244de'
+    oldFile: null
+  /config/log.php:
+    newFile: !uuid '8578be703dd47548aa811efd587d7a85423e8e8a'
+    oldFile: null
+  /config/middleware.php:
+    newFile: !uuid 'eec240f550c38baa4c8dfd1a204f500a9a6ce2bf'
+    oldFile: null
+  /config/plugin:
+    newFile: !uuid '22e2fbf3f9496b20c116fda864f8105fe5c0b06b'
+    oldFile: null
+  /config/plugin/webman:
+    newFile: !uuid 'c3eebdeb3d33b80b478f76eb5a918cc8adeb72d7'
+    oldFile: null
+  /config/plugin/webman/channel:
+    newFile: !uuid 'c0f2b54004a05aed0947a146bd979cb79db03783'
+    oldFile: null
+  /config/plugin/webman/channel/app.php:
+    newFile: !uuid '6c28d66de642fae56b5075e47dd95374db7b4b88'
+    oldFile: null
+  /config/plugin/webman/channel/process.php:
+    newFile: !uuid 'cd87f0a6ea0d6aa75b5703246d42200069ea210e'
+    oldFile: null
+  /config/process.php:
+    newFile: !uuid '061b02def71a8acdd7d77708d29c8450f1d3cef4'
+    oldFile: null
+  /config/redis.php:
+    newFile: !uuid '4efd6e8b3e96e6a807f8eaaa56a7baa9517d56ed'
+    oldFile: null
+  /config/route.php:
+    newFile: !uuid '3ee95e8671a254c407c33a40e25498437ac24f86'
+    oldFile: null
+  /config/server.php:
+    newFile: !uuid 'f64ba28643bee6182bcbf05370eac0054d076e1e'
+    oldFile: null
+  /config/session.php:
+    newFile: !uuid '0bfcbe398de67c3de62ee1a3b17c32bcd9c97e51'
+    oldFile: null
+  /config/static.php:
+    newFile: !uuid '2f76cf38d4209c6d750349061e33dd7f97d94bb1'
+    oldFile: null
+  /config/translation.php:
+    newFile: !uuid '0b06c016a63d498cd384d6fdd6e5a7dfef6d2bf9'
+    oldFile: null
+  /config/view.php:
+    newFile: !uuid 'bfccf3a57a14952ff1d42c49e95d10b72917bd0b'
+    oldFile: null
+  /luckysheet:
+    newFile: !uuid '6c94a83f79a6c323efb492b1030f23fe0c26c985'
+    oldFile: null
+  /luckysheet/assets:
+    newFile: !uuid '051d4c22a29b69ae171c357e011fff46ad37e523'
+    oldFile: null
+  /luckysheet/assets/iconfont:
+    newFile: !uuid '7af1616463b9c392a4eef8c9a476e7ead5e912cf'
+    oldFile: null
+  /luckysheet/assets/iconfont/Anton-Regular.ttf:
+    newFile: !uuid '5a582b18064adb3a2b8191e7c26875160172e829'
+    oldFile: null
+  /luckysheet/assets/iconfont/HanaleiFill-Regular.ttf:
+    newFile: !uuid 'b7e94ffb05333cac6867a09addd3664b37c704e1'
+    oldFile: null
+  /luckysheet/assets/iconfont/Pacifico-Regular.ttf:
+    newFile: !uuid 'f85aee040c653d292ffde2ea4ebe0cd2d91833d9'
+    oldFile: null
+  /luckysheet/assets/iconfont/demo.css:
+    newFile: !uuid 'a2b02ad4599beb8f19a598bda5c7e42b5f6633d5'
+    oldFile: null
+  /luckysheet/assets/iconfont/demo_index.html:
+    newFile: !uuid 'eb5974adff35cf26ae688568bdf5576889443a40'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.css:
+    newFile: !uuid '77487687c79247f93dfb649d913fd62c24fa3c99'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.eot:
+    newFile: !uuid '7cc74131abf21b5974ddfcba7e34d2c84c9129aa'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.js:
+    newFile: !uuid '803f0f592c71846b62f9ec1590270e30f5dc1282'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.json:
+    newFile: !uuid '9aacca0a00fed76b272762d8de20122c2096925b'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.svg:
+    newFile: !uuid 'e606562e880c900bdbb15bb5a80638b80dc2b35a'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.ttf:
+    newFile: !uuid 'aadcc090259eb588177c4f8ba66df4bbd0d53566'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.woff:
+    newFile: !uuid 'cebb184a1ab10a674095fc93d4dc5e36779cfaf5'
+    oldFile: null
+  /luckysheet/assets/iconfont/iconfont.woff2:
+    newFile: !uuid '6a1edbcb844d2db9a24b26e70f7b9465a82374ff'
+    oldFile: null
+  /luckysheet/back:
+    newFile: !uuid '6edcc98e799f0d8b8d0038b795921074dc7ff0e2'
+    oldFile: null
+  /luckysheet/back/assets:
+    newFile: !uuid '051d4c22a29b69ae171c357e011fff46ad37e523'
+    oldFile: null
+  /luckysheet/back/assets/iconfont:
+    newFile: !uuid '7af1616463b9c392a4eef8c9a476e7ead5e912cf'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/Anton-Regular.ttf:
+    newFile: !uuid '5a582b18064adb3a2b8191e7c26875160172e829'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/HanaleiFill-Regular.ttf:
+    newFile: !uuid 'b7e94ffb05333cac6867a09addd3664b37c704e1'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/Pacifico-Regular.ttf:
+    newFile: !uuid 'f85aee040c653d292ffde2ea4ebe0cd2d91833d9'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/demo.css:
+    newFile: !uuid 'a2b02ad4599beb8f19a598bda5c7e42b5f6633d5'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/demo_index.html:
+    newFile: !uuid 'eb5974adff35cf26ae688568bdf5576889443a40'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.css:
+    newFile: !uuid '77487687c79247f93dfb649d913fd62c24fa3c99'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.eot:
+    newFile: !uuid '7cc74131abf21b5974ddfcba7e34d2c84c9129aa'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.js:
+    newFile: !uuid '803f0f592c71846b62f9ec1590270e30f5dc1282'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.json:
+    newFile: !uuid '9aacca0a00fed76b272762d8de20122c2096925b'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.svg:
+    newFile: !uuid 'e606562e880c900bdbb15bb5a80638b80dc2b35a'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.ttf:
+    newFile: !uuid 'aadcc090259eb588177c4f8ba66df4bbd0d53566'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.woff:
+    newFile: !uuid 'cebb184a1ab10a674095fc93d4dc5e36779cfaf5'
+    oldFile: null
+  /luckysheet/back/assets/iconfont/iconfont.woff2:
+    newFile: !uuid '6a1edbcb844d2db9a24b26e70f7b9465a82374ff'
+    oldFile: null
+  /luckysheet/back/css:
+    newFile: !uuid 'accd54fd88e551d51d7a49b3476246b52219e0e0'
+    oldFile: null
+  /luckysheet/back/css/EwaAntH.gif:
+    newFile: !uuid 'd593cf0728ce695a3c82cbd68995bd855a3f2b85'
+    oldFile: null
+  /luckysheet/back/css/EwaAntV.gif:
+    newFile: !uuid '44d324095c71702103d971782a327bf7272b0d15'
+    oldFile: null
+  /luckysheet/back/css/arrow-down.png:
+    newFile: !uuid '89a612f6e6aeac91bf76c8272865fd75837fce95'
+    oldFile: null
+  /luckysheet/back/css/loading.gif:
+    newFile: !uuid '7980d81e83e9ac406496b9d6e57b3a6bff630018'
+    oldFile: null
+  /luckysheet/back/css/luckysheet.css:
+    newFile: !uuid '9096fcb4cbdfd94d11b7ca9b8d7d9061a48026fe'
+    oldFile: null
+  /luckysheet/back/css/menuSprite.svg:
+    newFile: !uuid '4eeea985f82777d51f5a0421cb68e42c70d905f5'
+    oldFile: null
+  /luckysheet/back/css/paint_16px.ico:
+    newFile: !uuid '7ae58fc45ae8eec1f64f81de6243f9ff7e69e050'
+    oldFile: null
+  /luckysheet/back/css/paint_24px.ico:
+    newFile: !uuid 'c816fcc1513f1bfcce3131596954caf6907d7d5c'
+    oldFile: null
+  /luckysheet/back/css/paint_32px.ico:
+    newFile: !uuid '8044fff705b9f06b05d97afa7f99c04567c699a3'
+    oldFile: null
+  /luckysheet/back/css/sprite38.svg:
+    newFile: !uuid 'e419cd84210827c15e51a73508b1a5ebfe34000b'
+    oldFile: null
+  /luckysheet/back/css/waffle_sprite.png:
+    newFile: !uuid '336ce4f1de438f1da055973a7b228741f2ef916a'
+    oldFile: null
+  /luckysheet/back/demoData:
+    newFile: !uuid 'c79d3ee3ff2dce8ea0d57de928f39cca833500a4'
+    oldFile: null
+  /luckysheet/back/demoData/demoFeature.js:
+    newFile: !uuid '14eac7f405208913df7947fb01bada467921f81f'
+    oldFile: null
+  /luckysheet/back/demoData/sheetCell.js:
+    newFile: !uuid '0f5a0d7dba4e1eda9b1690aae87218bf8eca668f'
+    oldFile: null
+  /luckysheet/back/demoData/sheetChart.js:
+    newFile: !uuid '88ceee459d0302173bd8c35077a03527b8fdd7c1'
+    oldFile: null
+  /luckysheet/back/demoData/sheetComment.js:
+    newFile: !uuid '36c49c071952e2a65b614efb9a2230d3bc57fc65'
+    oldFile: null
+  /luckysheet/back/demoData/sheetConditionFormat.js:
+    newFile: !uuid '10ce9e8007f65e63c581255207a91524517cf13e'
+    oldFile: null
+  /luckysheet/back/demoData/sheetDataVerification.js:
+    newFile: !uuid 'd99074a99a8731377f2b5efcf9d884d81262b8cb'
+    oldFile: null
+  /luckysheet/back/demoData/sheetFormula.js:
+    newFile: !uuid 'c645ee8871b2299dd65c631a7ac64b4f07df4a6d'
+    oldFile: null
+  /luckysheet/back/demoData/sheetPicture.js:
+    newFile: !uuid 'ab7a651a038a36f5552f37f164b2afd1061a4469'
+    oldFile: null
+  /luckysheet/back/demoData/sheetPivotTable.js:
+    newFile: !uuid '8c336483ce2a79f0321e0144c69d7f6e99d2e346'
+    oldFile: null
+  /luckysheet/back/demoData/sheetPivotTableData.js:
+    newFile: !uuid '4ebf5d145990b81a8b8bf91c93a6b00169cadc53'
+    oldFile: null
+  /luckysheet/back/demoData/sheetSparkline.js:
+    newFile: !uuid 'dd2b91d2c2489c2468f2d530547d7d248cf94158'
+    oldFile: null
+  /luckysheet/back/demoData/sheetTable.js:
+    newFile: !uuid '2e6b921a538f2263cbda0a50176c552ff39463c5'
+    oldFile: null
+  /luckysheet/back/expendPlugins:
+    newFile: !uuid 'd9ebd608d278195b8ffdbc11f31cfaa1214e0ec7'
+    oldFile: null
+  /luckysheet/back/expendPlugins/chart:
+    newFile: !uuid '4e282fb149a668b590d78d390f263a46b65c280c'
+    oldFile: null
+  /luckysheet/back/expendPlugins/chart/chartmix.css:
+    newFile: !uuid '11517bd45bcff51d423c7d57ac6192664b806a3b'
+    oldFile: null
+  /luckysheet/back/expendPlugins/chart/chartmix.umd.min.js:
+    newFile: !uuid 'c91b9fef1249d39381d7e6eb0665b309948c4f84'
+    oldFile: null
+  /luckysheet/back/expendPlugins/print:
+    newFile: !uuid 'a6517df909e09cfeda0e17b9695a3dff3f66a6be'
+    oldFile: null
+  /luckysheet/back/expendPlugins/print/.gitignore:
+    newFile: !uuid 'fa7fd848679892b0306be5cdc07f4cf42ddd7056'
+    oldFile: null
+  /luckysheet/back/fonts:
+    newFile: !uuid '5190398b24837dceb8cc9c7baa818fda73c147b3'
+    oldFile: null
+  /luckysheet/back/fonts/FontAwesome.otf:
+    newFile: !uuid '401ec0f36e4f73b8efa40bd6f604fe80d286db70'
+    oldFile: null
+  /luckysheet/back/fonts/fontawesome-webfont.eot:
+    newFile: !uuid 'e9f60ca953f93e35eab4108bd414bc02ddcf3928'
+    oldFile: null
+  /luckysheet/back/fonts/fontawesome-webfont.svg:
+    newFile: !uuid 'd7534c975b2a23edd3bd0b3f7e8c4be104f2a276'
+    oldFile: null
+  /luckysheet/back/fonts/fontawesome-webfont.ttf:
+    newFile: !uuid '35acda2fa1196aad98c2adf4378a7611dd713aa3'
+    oldFile: null
+  /luckysheet/back/fonts/fontawesome-webfont.woff:
+    newFile: !uuid '400014a4b06eee3d0c0d54402a47ab2601b2862b'
+    oldFile: null
+  /luckysheet/back/fonts/fontawesome-webfont.woff2:
+    newFile: !uuid '4d13fc60404b91e398a37200c4a77b645cfd9586'
+    oldFile: null
+  /luckysheet/back/index.html:
+    newFile: !uuid '30e2cd6b466551e6e31a19e8deb8e1788e1c18c9'
+    oldFile: null
+  /luckysheet/back/luckysheet.esm.js:
+    newFile: !uuid '062d0c93563d15cc191caa0a35500b320bd04898'
+    oldFile: null
+  /luckysheet/back/luckysheet.esm.js.map:
+    newFile: !uuid 'd36db228cf29304dc1b7c92a955ec70fd63cf992'
+    oldFile: null
+  /luckysheet/back/luckysheet.umd.js:
+    newFile: !uuid '3c2e00e5ee754b9e63df14133cea05f382a60fca'
+    oldFile: null
+  /luckysheet/back/luckysheet.umd.js.map:
+    newFile: !uuid '43aad3deb070c07be451dcc6be17710d7a379783'
+    oldFile: null
+  /luckysheet/back/plugins:
+    newFile: !uuid 'a9e71921e33d0c49e25d07c6afa1d0573332bb5d'
+    oldFile: null
+  /luckysheet/back/plugins/css:
+    newFile: !uuid '841e9bf3d3ab6aa74e68bdb22d73bfaa803fec49'
+    oldFile: null
+  /luckysheet/back/plugins/css/pluginsCss.css:
+    newFile: !uuid '7d55f1ed5fd6db40f8f55fc35f9a9729be2a377f'
+    oldFile: null
+  /luckysheet/back/plugins/images:
+    newFile: !uuid '3ab011ffd4df7ab59460d00c02f6a9b1e4ed579a'
+    oldFile: null
+  /luckysheet/back/plugins/images/CFcolorGradation.png:
+    newFile: !uuid 'b094ab27395a250240eff36beb503593852b9a40'
+    oldFile: null
+  /luckysheet/back/plugins/images/CFdataBar.png:
+    newFile: !uuid '157c0d5b0ea74087530305c6e7a6db2240c7a3e9'
+    oldFile: null
+  /luckysheet/back/plugins/images/CFicons.png:
+    newFile: !uuid '131a526dd671d0b5c18d8ca36505e15a0f567767'
+    oldFile: null
+  /luckysheet/back/plugins/images/icon_dropCell.png:
+    newFile: !uuid '649a73a9450525fc29d5ae275b079e5b2704a496'
+    oldFile: null
+  /luckysheet/back/plugins/images/js.png:
+    newFile: !uuid '11264e03b88f46932c4419e6d6d8928b5b1efce3'
+    oldFile: null
+  /luckysheet/back/plugins/images/ui-icons_444444_256x240.png:
+    newFile: !uuid '19f664d970194372c3228494e34ac01d611a4d45'
+    oldFile: null
+  /luckysheet/back/plugins/images/ui-icons_555555_256x240.png:
+    newFile: !uuid 'e965f6d97c6e39e711dbba68889a7d1f3d95eb45'
+    oldFile: null
+  /luckysheet/back/plugins/images/ui-icons_777620_256x240.png:
+    newFile: !uuid '9785948a293a095a65e34ffb775dfc252bb11c7b'
+    oldFile: null
+  /luckysheet/back/plugins/images/ui-icons_777777_256x240.png:
+    newFile: !uuid '323c4564a74caa26eca81548d184610bcaedfb1d'
+    oldFile: null
+  /luckysheet/back/plugins/images/ui-icons_cc0000_256x240.png:
+    newFile: !uuid '45ac7787cd2bb4d6c3eea7e6e4a893034ddf75d8'
+    oldFile: null
+  /luckysheet/back/plugins/images/ui-icons_ffffff_256x240.png:
+    newFile: !uuid 'fe41d2d0fdd40f87538d2312fa537a799994e55b'
+    oldFile: null
+  /luckysheet/back/plugins/js:
+    newFile: !uuid '37c2e86ef806ca3a770b11a58e6c6971a0b36737'
+    oldFile: null
+  /luckysheet/back/plugins/js/plugin.js:
+    newFile: !uuid 'cbc3d9d11e95bc11a96cddf9e5c525ff00f35448'
+    oldFile: null
+  /luckysheet/back/plugins/plugins.css:
+    newFile: !uuid 'ade87253507bf488f779841089e8d399ae4685b2'
+    oldFile: null
+  /luckysheet/css:
+    newFile: !uuid 'accd54fd88e551d51d7a49b3476246b52219e0e0'
+    oldFile: null
+  /luckysheet/css/EwaAntH.gif:
+    newFile: !uuid 'd593cf0728ce695a3c82cbd68995bd855a3f2b85'
+    oldFile: null
+  /luckysheet/css/EwaAntV.gif:
+    newFile: !uuid '44d324095c71702103d971782a327bf7272b0d15'
+    oldFile: null
+  /luckysheet/css/arrow-down.png:
+    newFile: !uuid '89a612f6e6aeac91bf76c8272865fd75837fce95'
+    oldFile: null
+  /luckysheet/css/loading.gif:
+    newFile: !uuid '7980d81e83e9ac406496b9d6e57b3a6bff630018'
+    oldFile: null
+  /luckysheet/css/luckysheet.css:
+    newFile: !uuid '9096fcb4cbdfd94d11b7ca9b8d7d9061a48026fe'
+    oldFile: null
+  /luckysheet/css/menuSprite.svg:
+    newFile: !uuid '4eeea985f82777d51f5a0421cb68e42c70d905f5'
+    oldFile: null
+  /luckysheet/css/paint_16px.ico:
+    newFile: !uuid '7ae58fc45ae8eec1f64f81de6243f9ff7e69e050'
+    oldFile: null
+  /luckysheet/css/paint_24px.ico:
+    newFile: !uuid 'c816fcc1513f1bfcce3131596954caf6907d7d5c'
+    oldFile: null
+  /luckysheet/css/paint_32px.ico:
+    newFile: !uuid '8044fff705b9f06b05d97afa7f99c04567c699a3'
+    oldFile: null
+  /luckysheet/css/sprite38.svg:
+    newFile: !uuid 'e419cd84210827c15e51a73508b1a5ebfe34000b'
+    oldFile: null
+  /luckysheet/css/waffle_sprite.png:
+    newFile: !uuid '336ce4f1de438f1da055973a7b228741f2ef916a'
+    oldFile: null
+  /luckysheet/demoData:
+    newFile: !uuid 'c79d3ee3ff2dce8ea0d57de928f39cca833500a4'
+    oldFile: null
+  /luckysheet/demoData/demoFeature.js:
+    newFile: !uuid '14eac7f405208913df7947fb01bada467921f81f'
+    oldFile: null
+  /luckysheet/demoData/sheetCell.js:
+    newFile: !uuid '0f5a0d7dba4e1eda9b1690aae87218bf8eca668f'
+    oldFile: null
+  /luckysheet/demoData/sheetChart.js:
+    newFile: !uuid '88ceee459d0302173bd8c35077a03527b8fdd7c1'
+    oldFile: null
+  /luckysheet/demoData/sheetComment.js:
+    newFile: !uuid '36c49c071952e2a65b614efb9a2230d3bc57fc65'
+    oldFile: null
+  /luckysheet/demoData/sheetConditionFormat.js:
+    newFile: !uuid '10ce9e8007f65e63c581255207a91524517cf13e'
+    oldFile: null
+  /luckysheet/demoData/sheetDataVerification.js:
+    newFile: !uuid 'd99074a99a8731377f2b5efcf9d884d81262b8cb'
+    oldFile: null
+  /luckysheet/demoData/sheetFormula.js:
+    newFile: !uuid 'c645ee8871b2299dd65c631a7ac64b4f07df4a6d'
+    oldFile: null
+  /luckysheet/demoData/sheetPicture.js:
+    newFile: !uuid 'ab7a651a038a36f5552f37f164b2afd1061a4469'
+    oldFile: null
+  /luckysheet/demoData/sheetPivotTable.js:
+    newFile: !uuid '8c336483ce2a79f0321e0144c69d7f6e99d2e346'
+    oldFile: null
+  /luckysheet/demoData/sheetPivotTableData.js:
+    newFile: !uuid '4ebf5d145990b81a8b8bf91c93a6b00169cadc53'
+    oldFile: null
+  /luckysheet/demoData/sheetSparkline.js:
+    newFile: !uuid 'dd2b91d2c2489c2468f2d530547d7d248cf94158'
+    oldFile: null
+  /luckysheet/demoData/sheetTable.js:
+    newFile: !uuid '2e6b921a538f2263cbda0a50176c552ff39463c5'
+    oldFile: null
+  /luckysheet/expendPlugins:
+    newFile: !uuid 'd9ebd608d278195b8ffdbc11f31cfaa1214e0ec7'
+    oldFile: null
+  /luckysheet/expendPlugins/chart:
+    newFile: !uuid '4e282fb149a668b590d78d390f263a46b65c280c'
+    oldFile: null
+  /luckysheet/expendPlugins/chart/chartmix.css:
+    newFile: !uuid '11517bd45bcff51d423c7d57ac6192664b806a3b'
+    oldFile: null
+  /luckysheet/expendPlugins/chart/chartmix.umd.min.js:
+    newFile: !uuid 'c91b9fef1249d39381d7e6eb0665b309948c4f84'
+    oldFile: null
+  /luckysheet/expendPlugins/print:
+    newFile: !uuid 'a6517df909e09cfeda0e17b9695a3dff3f66a6be'
+    oldFile: null
+  /luckysheet/expendPlugins/print/.gitignore:
+    newFile: !uuid 'fa7fd848679892b0306be5cdc07f4cf42ddd7056'
+    oldFile: null
+  /luckysheet/fonts:
+    newFile: !uuid '5190398b24837dceb8cc9c7baa818fda73c147b3'
+    oldFile: null
+  /luckysheet/fonts/FontAwesome.otf:
+    newFile: !uuid '401ec0f36e4f73b8efa40bd6f604fe80d286db70'
+    oldFile: null
+  /luckysheet/fonts/fontawesome-webfont.eot:
+    newFile: !uuid 'e9f60ca953f93e35eab4108bd414bc02ddcf3928'
+    oldFile: null
+  /luckysheet/fonts/fontawesome-webfont.svg:
+    newFile: !uuid 'd7534c975b2a23edd3bd0b3f7e8c4be104f2a276'
+    oldFile: null
+  /luckysheet/fonts/fontawesome-webfont.ttf:
+    newFile: !uuid '35acda2fa1196aad98c2adf4378a7611dd713aa3'
+    oldFile: null
+  /luckysheet/fonts/fontawesome-webfont.woff:
+    newFile: !uuid '400014a4b06eee3d0c0d54402a47ab2601b2862b'
+    oldFile: null
+  /luckysheet/fonts/fontawesome-webfont.woff2:
+    newFile: !uuid '4d13fc60404b91e398a37200c4a77b645cfd9586'
+    oldFile: null
+  /luckysheet/index.html:
+    newFile: !uuid 'd0c4ef84a217d03940446f949d91345bfb352957'
+    oldFile: null
+  /luckysheet/luckysheet.esm.js:
+    newFile: !uuid '062d0c93563d15cc191caa0a35500b320bd04898'
+    oldFile: null
+  /luckysheet/luckysheet.esm.js.map:
+    newFile: !uuid 'd36db228cf29304dc1b7c92a955ec70fd63cf992'
+    oldFile: null
+  /luckysheet/luckysheet.umd.js:
+    newFile: !uuid '3c2e00e5ee754b9e63df14133cea05f382a60fca'
+    oldFile: null
+  /luckysheet/luckysheet.umd.js.map:
+    newFile: !uuid '43aad3deb070c07be451dcc6be17710d7a379783'
+    oldFile: null
+  /luckysheet/pako:
+    newFile: !uuid '7ad7284dcd9377cd244e84a857e865bbed22eebc'
+    oldFile: null
+  /luckysheet/pako/.eslintrc.yml:
+    newFile: !uuid 'dfa3a4922a09c4413659be63b103197595a27cea'
+    oldFile: null
+  /luckysheet/pako/.github:
+    newFile: !uuid 'bd5500c166c1d1a1e3aa7884f767cd1af4105359'
+    oldFile: null
+  /luckysheet/pako/.github/FUNDING.yml:
+    newFile: !uuid '0907d9b6349f105e3f4703c71279ce6eede6108a'
+    oldFile: null
+  /luckysheet/pako/.github/workflows:
+    newFile: !uuid 'a9aedc277ddb025f111f63f903d6c992890ff58c'
+    oldFile: null
+  /luckysheet/pako/.github/workflows/ci.yml:
+    newFile: !uuid '5fa8dc22ecaa4fd587913df999d331769a1ee38d'
+    oldFile: null
+  /luckysheet/pako/.gitignore:
+    newFile: !uuid 'f787a1bb0316765d3a58bace8fda3d2b0ab3b7d0'
+    oldFile: null
+  /luckysheet/pako/.ndocrc:
+    newFile: !uuid '0366260f94598e193998b51c161259d9b2e8e71f'
+    oldFile: null
+  /luckysheet/pako/CHANGELOG.md:
+    newFile: !uuid '4493c29266205af9e73a6612486fc8fb38e715be'
+    oldFile: null
+  /luckysheet/pako/LICENSE:
+    newFile: !uuid '96b93484062f11f295c3ba83df5c882cd530ff92'
+    oldFile: null
+  /luckysheet/pako/README.md:
+    newFile: !uuid 'be65128c1366efaaf7b5f76d931870ed39de9fae'
+    oldFile: null
+  /luckysheet/pako/benchmark:
+    newFile: !uuid 'c12adf8b357e5f95bb48ec6c8debdc8b9653798a'
+    oldFile: null
+  /luckysheet/pako/benchmark/README.md:
+    newFile: !uuid 'c978316ca2dd08fdcc07b30730a75b34290d1bfb'
+    oldFile: null
+  /luckysheet/pako/benchmark/benchmark.js:
+    newFile: !uuid 'b038a0986d68e6432f9f201c8148c66a611e7545'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations:
+    newFile: !uuid '597fdaad7d9613d228c140824b5720eb9879db2d'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/deflate-imaya:
+    newFile: !uuid '10f63986ad5f73366013db1a0ac96a178ac5dcae'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/deflate-imaya/index.js:
+    newFile: !uuid '81baae60827096e93140b87e29d46ed49e7cccd0'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/deflate-pako:
+    newFile: !uuid 'd4d6683eca6c8931b7f9dd9f35e72b8d9268ecd8'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/deflate-pako/index.js:
+    newFile: !uuid '47025494c849bd5a9763352dd9d9b89a1353a387'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/deflate-zlib:
+    newFile: !uuid '785a3d481f095af771428bc582c69f1d5e3f3718'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/deflate-zlib/index.js:
+    newFile: !uuid '8a3d20508894675d3e6e785e092752fcc2dd7030'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/gzip-pako:
+    newFile: !uuid '7decf6c7a782b53238dbe209ece4c8fe39b0abb1'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/gzip-pako/index.js:
+    newFile: !uuid '37c928642e5ab9173544c55fc13918038f188f5a'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/inflate-imaya:
+    newFile: !uuid 'cebd69031d49014b88a5d8ff69d755ca58908902'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/inflate-imaya/index.js:
+    newFile: !uuid '54a18ec205093f2faa59292fcd0e443e259cadb2'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/inflate-pako:
+    newFile: !uuid 'af3d978cf875cb88b3e2d8dda89a2aaffaf98eb5'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/inflate-pako/index.js:
+    newFile: !uuid '8813382835c9f37968772512ee35301196baf28d'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/inflate-zlib:
+    newFile: !uuid '654889eb31574dcdcf314a71d87fe9bdbf5f1b1f'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/inflate-zlib/index.js:
+    newFile: !uuid '3d9fda36739b917eadf397244762056abb9b2d65'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/ungzip-pako:
+    newFile: !uuid '36fa6f1de77583e5aceda82e8d0d835b0de20539'
+    oldFile: null
+  /luckysheet/pako/benchmark/implementations/ungzip-pako/index.js:
+    newFile: !uuid 'b86f024626fc5e32c41f24d1a1f2ac4ea50defc7'
+    oldFile: null
+  /luckysheet/pako/benchmark/package.json:
+    newFile: !uuid '95366d6226001028334f8cd24916902f42ea1d6a'
+    oldFile: null
+  /luckysheet/pako/benchmark/profile.js:
+    newFile: !uuid '452e6c0728e8871d14a4dbe83f282c08611d9d52'
+    oldFile: null
+  /luckysheet/pako/benchmark/samples:
+    newFile: !uuid '06c4135df4e89e42255adcc813aa01f792d92268'
+    oldFile: null
+  /luckysheet/pako/benchmark/samples/lorem_1mb.txt:
+    newFile: !uuid 'c1f4cd633316d14b140e53585236ba4df59d4649'
+    oldFile: null
+  /luckysheet/pako/dist:
+    newFile: !uuid 'a5f4ceb910a2805998c3aaeab8667d590d429b1d'
+    oldFile: null
+  /luckysheet/pako/dist/pako.es5.js:
+    newFile: !uuid '08f73c3212f4e5ad4f1d23df00d22227a0f0b7c3'
+    oldFile: null
+  /luckysheet/pako/dist/pako.es5.min.js:
+    newFile: !uuid '183e8ef3312c7c007686bb10c1227047f67f6282'
+    oldFile: null
+  /luckysheet/pako/dist/pako.esm.mjs:
+    newFile: !uuid '321b1547a74d63545ae054c0defee472093ffb4a'
+    oldFile: null
+  /luckysheet/pako/dist/pako.js:
+    newFile: !uuid 'c3c12bf9bd888b53275a8d8306371edc2d0f73bb'
+    oldFile: null
+  /luckysheet/pako/dist/pako.min.js:
+    newFile: !uuid '309f48c6879e071898c831cc11fc01408baa7e29'
+    oldFile: null
+  /luckysheet/pako/dist/pako_deflate.es5.js:
+    newFile: !uuid 'a8b86c17a99c6983f61dd9a3ea988a3ed577c114'
+    oldFile: null
+  /luckysheet/pako/dist/pako_deflate.es5.min.js:
+    newFile: !uuid '2a25855d33b71d67fe40c1b6d94b9d374542a5f6'
+    oldFile: null
+  /luckysheet/pako/dist/pako_deflate.js:
+    newFile: !uuid '49015b57b6de2d31f1deadc624bfce944af9e392'
+    oldFile: null
+  /luckysheet/pako/dist/pako_deflate.min.js:
+    newFile: !uuid '39097b3f1ec8add7cc0c6bd1e78b1d7830ed1c52'
+    oldFile: null
+  /luckysheet/pako/dist/pako_inflate.es5.js:
+    newFile: !uuid 'd1c1afe83b0711d2e2176c3ccd1a338c854175ab'
+    oldFile: null
+  /luckysheet/pako/dist/pako_inflate.es5.min.js:
+    newFile: !uuid 'fbf1b07bd3df85250a45c65d361dadfb880adabe'
+    oldFile: null
+  /luckysheet/pako/dist/pako_inflate.js:
+    newFile: !uuid '7e9a41e451c089ed8455db59c90eaa6ebcd1f5f0'
+    oldFile: null
+  /luckysheet/pako/dist/pako_inflate.min.js:
+    newFile: !uuid 'd85c8f866e5a682ee161b3343616ee0020f8b07a'
+    oldFile: null
+  /luckysheet/pako/examples:
+    newFile: !uuid '6a0a1f69238a84d57f6d0a5835635620e8fd069c'
+    oldFile: null
+  /luckysheet/pako/examples/.eslintrc.yml:
+    newFile: !uuid '933dad4ab1bfa4dfa36c8f04ead85fe28d476c91'
+    oldFile: null
+  /luckysheet/pako/examples/README.md:
+    newFile: !uuid 'ee6b2fc772bc817a98ca8f9c91ac9a9550b8e7c3'
+    oldFile: null
+  /luckysheet/pako/examples/browser_post.html:
+    newFile: !uuid '3d328f2d9002fe2bcb215b028cdd68ef68eff4b3'
+    oldFile: null
+  /luckysheet/pako/examples/browser_socket.html:
+    newFile: !uuid '5c1a0740ee1052f65e5cc7b3c7fe10d0f9a82f6f'
+    oldFile: null
+  /luckysheet/pako/examples/server.js:
+    newFile: !uuid 'f31503e95f6c6086b278cd71d4d0f1a8229ba7ab'
+    oldFile: null
+  /luckysheet/pako/index.js:
+    newFile: !uuid '0dfc27444009fc0338f7ddc58336b42a97e4a2e5'
+    oldFile: null
+  /luckysheet/pako/lib:
+    newFile: !uuid 'e31b09ebb2c4cffaa1d8b9579d269bae38037bfb'
+    oldFile: null
+  /luckysheet/pako/lib/deflate.js:
+    newFile: !uuid '0d114aa5f9f11de59c71ebcec75009a11907ec89'
+    oldFile: null
+  /luckysheet/pako/lib/inflate.js:
+    newFile: !uuid '33fd8661f230f1005d61502c9c3647ca53823951'
+    oldFile: null
+  /luckysheet/pako/lib/utils:
+    newFile: !uuid 'b7ee90bf0b018bc8730ef82819bf3e6f7019288a'
+    oldFile: null
+  /luckysheet/pako/lib/utils/common.js:
+    newFile: !uuid '9c9a997f4517eaef87e97ca9d907b6aecd0c67ea'
+    oldFile: null
+  /luckysheet/pako/lib/utils/strings.js:
+    newFile: !uuid '01f37562b32d3dcbd9571a54c5b0d4fc773fb955'
+    oldFile: null
+  /luckysheet/pako/lib/zlib:
+    newFile: !uuid '16e46fcc28d2dd3f18b159158a6abf5e3f322d32'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/README:
+    newFile: !uuid '610a39b45551bf0043517cd35f14e6345e6f7c7d'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/adler32.js:
+    newFile: !uuid 'e1f7a81ff71a8cafc33c3cdf1db0c3adb1d514cc'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/constants.js:
+    newFile: !uuid '6c299a8a72b34c1e3becb1ff03fdc8b4580837a0'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/crc32.js:
+    newFile: !uuid '838ee94f5b5d00bd487d2e55634d73553ded93b5'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/deflate.js:
+    newFile: !uuid 'ecc6e101e78192f507b025dfb096b064bbd3bfd8'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/gzheader.js:
+    newFile: !uuid '000f1272c51502161f63265151d4663e548475b9'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/inffast.js:
+    newFile: !uuid 'caa25755f0c1b504753cec78d48c692c6cf4bde6'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/inflate.js:
+    newFile: !uuid 'd3b58d70c6be0ccf7a4e8ed0366f4b7630e51fea'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/inftrees.js:
+    newFile: !uuid '00464e6d41352409c8313385a677909c2d1a9b8a'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/messages.js:
+    newFile: !uuid '9aa0f2bd7f259ab0a80e8ef6bce4f620448d30b4'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/trees.js:
+    newFile: !uuid 'd8671b7a28adeec40a5970c0da4f3bf33131d5b1'
+    oldFile: null
+  /luckysheet/pako/lib/zlib/zstream.js:
+    newFile: !uuid 'c75a769f6ce5c98929257e34179fab4b932da4f0'
+    oldFile: null
+  /luckysheet/pako/package.json:
+    newFile: !uuid '0531af65f5bd94108effa3d311706bdd577a84fa'
+    oldFile: null
+  /luckysheet/pako/rollup.config.js:
+    newFile: !uuid '2ea64fe154a5a368d0786c40b40b1e17856334c7'
+    oldFile: null
+  /luckysheet/pako/support:
+    newFile: !uuid '3314a5568c1daa81e5cde2bb01c42738fa88218e'
+    oldFile: null
+  /luckysheet/pako/support/build_doc.js:
+    newFile: !uuid '3a47703b1f166f0f723d0e8d1100cda29bdd6726'
+    oldFile: null
+  /luckysheet/pako/support/build_fixtures.js:
+    newFile: !uuid '0e7a8aea57df6541ad62549e843a94098dfb15ff'
+    oldFile: null
+  /luckysheet/pako/test:
+    newFile: !uuid '733d9bed274665e3b0b6d08acef7b9d261202def'
+    oldFile: null
+  /luckysheet/pako/test/.eslintrc.yml:
+    newFile: !uuid '28b3a401ee9628d658df0d2c93c32517bffd5a68'
+    oldFile: null
+  /luckysheet/pako/test/binary_compare.js:
+    newFile: !uuid 'de05859dcfeb98dcc360bb2cc63177344ec7b3d8'
+    oldFile: null
+  /luckysheet/pako/test/chunks.js:
+    newFile: !uuid '900b05386b49b4c563ce29a0a225d193aa2785f1'
+    oldFile: null
+  /luckysheet/pako/test/deflate.js:
+    newFile: !uuid '3d1e463e4f787ffd423887f46f9ffe283be8f6ba'
+    oldFile: null
+  /luckysheet/pako/test/deflate_cover.js:
+    newFile: !uuid '40320c718cfdd8afe6d0d271b79aa6982d2e36f1'
+    oldFile: null
+  /luckysheet/pako/test/fixtures:
+    newFile: !uuid '8b1450c08d61d0b4544302e0222f1fcfe1d3e138'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/bad_wbits.deflate:
+    newFile: !uuid 'f50ac11de306c4f5948115fb6c568f5729bea957'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/bad_wbits.txt:
+    newFile: !uuid '755630aab2a13e82baabdb325eb1a56637e1071c'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare:
+    newFile: !uuid '90e2601b4297b2e7a7bcf1d3f949eae3a85f1675'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate.bin:
+    newFile: !uuid 'c3df954d3c87a404130d429d51fab630d48f4e22'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflateRaw.bin:
+    newFile: !uuid '49a88fc4075d6a0227811cdc7b9102648c561acb'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflateRaw_level=1.bin:
+    newFile: !uuid 'c51f71bb4632b630e3f09545f6989a1d6b651946'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflateRaw_level=4.bin:
+    newFile: !uuid 'fb9d9aa0bb8dbcd88003c249ea72345c0b21aad3'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflateRaw_windowBits=15.bin:
+    newFile: !uuid '49a88fc4075d6a0227811cdc7b9102648c561acb'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_dictionary=spdy.bin:
+    newFile: !uuid '2ca5edd9f4d267c42b7079156e3d802d2f457699'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_dictionary=trivial.bin:
+    newFile: !uuid '3957e6bf5ef922090eb25fbf1ca7e144a58fb037'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=-1.bin:
+    newFile: !uuid 'c3df954d3c87a404130d429d51fab630d48f4e22'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=1.bin:
+    newFile: !uuid '0f9b4b0ed3ac065b27bff56bea78941ee26f2a6e'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=2.bin:
+    newFile: !uuid '4da75f3ff5d92a6069c39b4d15020702278e5445'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=3.bin:
+    newFile: !uuid '3e6c1c4d1a7070bf621fb2842cb24720203fba0d'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=4.bin:
+    newFile: !uuid 'd8b10381adb66473d589e2fe240c09bfae5a2517'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=5.bin:
+    newFile: !uuid '29fe4276c19535af1e7e960b7734aa487769d239'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=6.bin:
+    newFile: !uuid 'c3df954d3c87a404130d429d51fab630d48f4e22'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=7.bin:
+    newFile: !uuid '480ca4088b9d9e5015bcf34a305ddaa71ed3572a'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=8.bin:
+    newFile: !uuid 'c5c7446c3d5e81f1795c58925298a8f82adff15b'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_level=9.bin:
+    newFile: !uuid 'c5c7446c3d5e81f1795c58925298a8f82adff15b'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=1.bin:
+    newFile: !uuid '01bf9aa273f178203734737775afdb061993c109'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=2.bin:
+    newFile: !uuid '88d5974f75c74143d40bb02f3d96920b3811ab43'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=3.bin:
+    newFile: !uuid 'aa1030d2a95d95fd0d1018b8754d3869f7b65e92'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=4.bin:
+    newFile: !uuid '9ed20b3ad03d09b41c85f3fd3c0dd6d7495994b1'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=5.bin:
+    newFile: !uuid '4e30aaa5c071d51e38093d9b38f3c75bc3af0adf'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=6.bin:
+    newFile: !uuid 'e2f1fb64bdd1d67a2e2593c043505b05545c38ef'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=7.bin:
+    newFile: !uuid 'd81730e3a89a7aa09a743a68a886afa488e98b80'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=8.bin:
+    newFile: !uuid 'c3df954d3c87a404130d429d51fab630d48f4e22'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_memLevel=9.bin:
+    newFile: !uuid 'b41d496e9db437034e170fcda0f23c9a645d592e'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_strategy=0.bin:
+    newFile: !uuid 'c3df954d3c87a404130d429d51fab630d48f4e22'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_strategy=1.bin:
+    newFile: !uuid 'a5cb7b187f7c4c76f6ebb8821f2c2a7900bd5cdd'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_strategy=2.bin:
+    newFile: !uuid 'b82c36ffcd9d1dca5cd7133032136fecebfa43b2'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_strategy=3.bin:
+    newFile: !uuid '72c13b6c1fae822f4e6e406757d80580eed438e6'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_strategy=4.bin:
+    newFile: !uuid '26124c00e3e76cfff75e0467a2206e09438223ff'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=10.bin:
+    newFile: !uuid '21a2d2fec84cc0eddb6a68b1d27e84e220eb6578'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=11.bin:
+    newFile: !uuid 'ae383ff6c93dc317cf3103d30acdaae1277e9e04'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=12.bin:
+    newFile: !uuid 'ea26586d5fb2bce7afb7c79362a35f0769edcce7'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=13.bin:
+    newFile: !uuid '5bdcb35cd1870afde1c7ae262b4ae82854d4b960'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=14.bin:
+    newFile: !uuid 'bb137f0b504fdaf4b2b3478ddf723ae69e88ea45'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=15.bin:
+    newFile: !uuid 'c3df954d3c87a404130d429d51fab630d48f4e22'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=8.bin:
+    newFile: !uuid '803259248188735fcd1fa910a68d6a2003e92430'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/deflate_windowBits=9.bin:
+    newFile: !uuid '803259248188735fcd1fa910a68d6a2003e92430'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/binary_compare/gzip.bin:
+    newFile: !uuid '3558d1f6bb9a838822cb5126f39228d196849a50'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/gzip-headers.gz:
+    newFile: !uuid '2956b22636f11e668233c3d1f145f72d6c215fa7'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/gzip-joined-bgzip.gz:
+    newFile: !uuid 'fc9f652383f2b79bb430406c37ed38112850884c'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/gzip-joined.gz:
+    newFile: !uuid 'ddafe9ed6903695c27a3abe68cb86ac1aba666c0'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/issue_78.bin:
+    newFile: !uuid 'cb6bc1671ca7bdf68d23312cea1494bde151dd28'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples:
+    newFile: !uuid 'ea0a0c709f5a336c4917e941f7f5d19121fe62f2'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples/blank.gif:
+    newFile: !uuid '75b945d2553848b8b6f41fe5e24599c0687b8472'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples/lorem.txt:
+    newFile: !uuid '291fa77da1361e6e8831f87caf1ad7db70ac2b57'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples/lorem_cat.jpeg:
+    newFile: !uuid '0837b3dbc151be26b7634f9429c932dcadfe17d8'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples/lorem_en_100k.txt:
+    newFile: !uuid 'c44c7366d55eea44142ec1c20280e32f98ec4d3c'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples/lorem_utf_100k.txt:
+    newFile: !uuid 'a3e2a2954d4cd223eadfd62937b8f3713e606650'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples/utf8.zip:
+    newFile: !uuid '363133b045dfafd2881d766b5576bbc365d5e966'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples_deflated_raw:
+    newFile: !uuid '02213e3fc4c783e4756a58cf76ca3d3a5edc46e2'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples_deflated_raw/KW_Rocketry_1.compressed:
+    newFile: !uuid '5c998e32acb6f1eb8e5a094ae6f9f1730368e01c'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples_deflated_raw/shapefile.compressed:
+    newFile: !uuid '49e4ff31363a50a94d248d3f1b6a2bd1b56d372b'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples_deflated_raw/sheet2.compressed:
+    newFile: !uuid '1f39c1a949fe177c3af0f3a2eab17141465c6ac4'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples_deflated_raw/sheet3.compressed:
+    newFile: !uuid 'dc0c8f44340983d6cb30970dcf836a4372a3d0e6'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/samples_deflated_raw/sheet4.compressed:
+    newFile: !uuid '8772615b656e4adbd54660feba6acf1aae46251b'
+    oldFile: null
+  /luckysheet/pako/test/fixtures/spdy_dict.txt:
+    newFile: !uuid 'c04395ecf7e5cc60e394f56980a8f1eb0f9d5306'
+    oldFile: null
+  /luckysheet/pako/test/gzip_specials.js:
+    newFile: !uuid 'ec155d446193426b13ccab4e5d77317877c19225'
+    oldFile: null
+  /luckysheet/pako/test/helpers.js:
+    newFile: !uuid '773dd33c8d67fed90a80449fbeebbac75278c0a4'
+    oldFile: null
+  /luckysheet/pako/test/inflate.js:
+    newFile: !uuid '67ae3db6003831baae2eb62c7db78675b2aadb5b'
+    oldFile: null
+  /luckysheet/pako/test/inflate_cover_ported.js:
+    newFile: !uuid '0f5bb159617305e9dde47d095c6cb737effa0d6d'
+    oldFile: null
+  /luckysheet/pako/test/misc.js:
+    newFile: !uuid 'd7d1d8623ebd891750b19f0117ece82a1404bad2'
+    oldFile: null
+  /luckysheet/pako/test/strings.js:
+    newFile: !uuid 'a88f5dcfe82b986408ebe8f11c75fd5b5b1ec645'
+    oldFile: null
+  /luckysheet/plugins:
+    newFile: !uuid 'a9e71921e33d0c49e25d07c6afa1d0573332bb5d'
+    oldFile: null
+  /luckysheet/plugins/css:
+    newFile: !uuid '841e9bf3d3ab6aa74e68bdb22d73bfaa803fec49'
+    oldFile: null
+  /luckysheet/plugins/css/pluginsCss.css:
+    newFile: !uuid '7d55f1ed5fd6db40f8f55fc35f9a9729be2a377f'
+    oldFile: null
+  /luckysheet/plugins/images:
+    newFile: !uuid '3ab011ffd4df7ab59460d00c02f6a9b1e4ed579a'
+    oldFile: null
+  /luckysheet/plugins/images/CFcolorGradation.png:
+    newFile: !uuid 'b094ab27395a250240eff36beb503593852b9a40'
+    oldFile: null
+  /luckysheet/plugins/images/CFdataBar.png:
+    newFile: !uuid '157c0d5b0ea74087530305c6e7a6db2240c7a3e9'
+    oldFile: null
+  /luckysheet/plugins/images/CFicons.png:
+    newFile: !uuid '131a526dd671d0b5c18d8ca36505e15a0f567767'
+    oldFile: null
+  /luckysheet/plugins/images/icon_dropCell.png:
+    newFile: !uuid '649a73a9450525fc29d5ae275b079e5b2704a496'
+    oldFile: null
+  /luckysheet/plugins/images/js.png:
+    newFile: !uuid '11264e03b88f46932c4419e6d6d8928b5b1efce3'
+    oldFile: null
+  /luckysheet/plugins/images/ui-icons_444444_256x240.png:
+    newFile: !uuid '19f664d970194372c3228494e34ac01d611a4d45'
+    oldFile: null
+  /luckysheet/plugins/images/ui-icons_555555_256x240.png:
+    newFile: !uuid 'e965f6d97c6e39e711dbba68889a7d1f3d95eb45'
+    oldFile: null
+  /luckysheet/plugins/images/ui-icons_777620_256x240.png:
+    newFile: !uuid '9785948a293a095a65e34ffb775dfc252bb11c7b'
+    oldFile: null
+  /luckysheet/plugins/images/ui-icons_777777_256x240.png:
+    newFile: !uuid '323c4564a74caa26eca81548d184610bcaedfb1d'
+    oldFile: null
+  /luckysheet/plugins/images/ui-icons_cc0000_256x240.png:
+    newFile: !uuid '45ac7787cd2bb4d6c3eea7e6e4a893034ddf75d8'
+    oldFile: null
+  /luckysheet/plugins/images/ui-icons_ffffff_256x240.png:
+    newFile: !uuid 'fe41d2d0fdd40f87538d2312fa537a799994e55b'
+    oldFile: null
+  /luckysheet/plugins/js:
+    newFile: !uuid '37c2e86ef806ca3a770b11a58e6c6971a0b36737'
+    oldFile: null
+  /luckysheet/plugins/js/plugin.js:
+    newFile: !uuid 'cbc3d9d11e95bc11a96cddf9e5c525ff00f35448'
+    oldFile: null
+  /luckysheet/plugins/plugins.css:
+    newFile: !uuid 'ade87253507bf488f779841089e8d399ae4685b2'
+    oldFile: null
+  /process:
+    newFile: !uuid '866bee5c4b483e24b5b6d8422bd5136c4b10066c'
+    oldFile: null
+  /process/ChannelClient.php:
+    newFile: !uuid 'f81faf42644eefca9d72b12041ac36df60a31a14'
+    oldFile: null
+  /process/Luckysheet.php:
+    newFile: !uuid 'c2b7260186a595a72abcfc11d8f93e0d7191b43a'
+    oldFile: null
+  /process/Monitor.php:
+    newFile: !uuid '5f6b6fc1527b0e6beca4e6b456a22b43477a95f9'
+    oldFile: null
+  /public:
+    newFile: !uuid '7f103a486484c2e33866f194e398d9bb33b0f9d7'
+    oldFile: null
+  /public/404.html:
+    newFile: !uuid '556b1d5f53163773c8182efac345fc6ce9bc9aff'
+    oldFile: null
+  /public/favicon.ico:
+    newFile: !uuid 'b9f722e0eeed8dc7f3639bd3295a7b0376b98eca'
+    oldFile: null
+  /runtime:
+    newFile: !uuid 'b70abad1926d17669bc1d0ed3b84f984748a8373'
+    oldFile: null
+  /runtime/.gitignore:
+    newFile: !uuid '1283e48e9b9e58e6e255052dac307f7883099917'
+    oldFile: null
+  /runtime/logs:
+    newFile: !uuid '71d1f1aa02e6ecb4f13e1cc36cd95abb538f0d4a'
+    oldFile: null
+  /runtime/logs/.gitignore:
+    newFile: !uuid 'a3a0c8b5f48c0260a4cb43aa577f9b18896ee280'
+    oldFile: null
+  /runtime/views:
+    newFile: !uuid 'ffef9a1285a898a1ffca31a117e4e63b8a68e93a'
+    oldFile: null
+  /runtime/views/.gitignore:
+    newFile: !uuid '005717ead0bb8f920c00d76feb8207deb7946a57'
+    oldFile: null
+  /runtime/webman.pid:
+    newFile: !uuid '17680eaf746bfecf437bd7c41b27685e5c13842c'
+    oldFile: null
+  /start.php:
+    newFile: !uuid '77b7c61f5e9b77a35897ad412c513f3ed9b340ed'
+    oldFile: null
+  /support:
+    newFile: !uuid '9b11eba99509c2a1e2d70b4dbf133bfcdf672efa'
+    oldFile: null
+  /support/Plugin.php:
+    newFile: !uuid '7eb4adf8078296ccb243e223d7f722767f083711'
+    oldFile: null
+  /support/Request.php:
+    newFile: !uuid '46a38ed59e7bf0c752fe8d8a0b844b7e88dc4ce7'
+    oldFile: null
+  /support/Response.php:
+    newFile: !uuid '8bd89370c87464f6a3d1348f910ad2f71163fdbc'
+    oldFile: null
+  /support/bootstrap.php:
+    newFile: !uuid '9c247efc47a77e5a36a7a8b76215fb081b839760'
+    oldFile: null
+  /support/helpers.php:
+    newFile: !uuid 'dabcedd12f8e12a259642285eab57571d1d8cfaf'
+    oldFile: null
+  /windows.bat:
+    newFile: !uuid 'd4f0738239823f34bc0eb36d2caf46364d1f6d59'
+    oldFile: null
+  /windows.php:
+    newFile: !uuid 'd87fed3dc32ad75ba09c47d0906abcffefa5f847'
+    oldFile: null
+gitCommitId: !uuid '158b844f62264e22bc594913486571d674e4c2b3'
 renames: {
   }
-revisionId: 1
+revisionId: 2
